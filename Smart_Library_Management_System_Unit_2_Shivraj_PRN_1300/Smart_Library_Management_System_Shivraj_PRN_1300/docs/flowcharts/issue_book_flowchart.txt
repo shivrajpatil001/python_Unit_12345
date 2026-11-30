@@ -1,0 +1,17 @@
+[START]
+   |
+Input Book ID
+   |
+<Book ID found?>
+   | No -> Display error -> [END]
+  Yes
+   |
+<Available copies greater than zero?>
+   | No -> Display out-of-stock -> [END]
+  Yes
+   |
+Decrease available copies by one
+   |
+Display confirmation
+   |
+[END]

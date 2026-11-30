@@ -1,0 +1,19 @@
+[START]
+   |
+Input Book ID, title, author, copies
+   |
+<Book ID unique and non-empty?>
+   | No -> Display error -> [END]
+  Yes
+   |
+<Title and author non-empty; copies positive integer?>
+   | No -> Display error -> [END]
+  Yes
+   |
+Create book record (available copies = total copies)
+   |
+Append record to library
+   |
+Display success
+   |
+[END]
