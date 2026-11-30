@@ -1,0 +1,16 @@
+"""String methods used for library text fields."""
+title = "  the great gatsby  "
+clean_title = title.strip()
+print("Original:", repr(title))
+print("strip():", clean_title)
+print("upper():", clean_title.upper())
+print("lower():", clean_title.lower())
+print("title():", clean_title.title())
+print("capitalize():", clean_title.capitalize())
+print("split():", "F. Scott Fitzgerald".split())
+print("join():", ", ".join(["Fiction", "History", "Sci-Fi"]))
+print("replace():", clean_title.replace("gatsby", "期待"))
+print("find():", clean_title.find("great"))
+print("count():", "banana".count("a"))
+print("startswith():", clean_title.startswith("the"))
+print("endswith():", "book.pdf".endswith(".pdf"))
